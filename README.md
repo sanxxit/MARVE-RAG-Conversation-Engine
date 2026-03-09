@@ -1,4 +1,4 @@
-# MARVE Conversational Engine
+# MARVE RAG Conversational Engine
 
 **A core subcomponent of the larger MARVE AI Assistant Platform**
 
@@ -7,7 +7,6 @@ This sophisticated AI conversational engine serves as the intelligent conversati
 ## 🏗️ **Part of the Larger MARVE Ecosystem**
 
 This Conversational Engine is a critical subcomponent of the comprehensive MARVE AI platform:
-- **Main MARVE Project**: [github.com/amitabhsingh64/marve0.1](https://github.com/amitabhsingh64/marve0.1)
 - **Master Orchestrator**: Coordinates task execution and agent management
 - **Voice Interface**: Real-time STT/TTS processing with low latency
 - **WindowsHelper**: System automation and Windows integration
@@ -389,10 +388,9 @@ This is a standalone extraction from the larger MARVE project, optimized for por
 
 ## 👤 **Author**
 
-**Amitabh Singh**
-- 🔗 **GitHub**: [@amitabhsingh64](https://github.com/amitabhsingh64)
-- 📧 **Email**: amitabhsingh128@gmail.com  
-- 🌐 **Main MARVE Project**: [github.com/amitabhsingh64/marve0.1](https://github.com/amitabhsingh64/marve0.1)
+**Sanchit Agrawal**
+- 🔗 **GitHub**: [@sanxxit](https://github.com/sanxxit)
+- 📧 **Email**: sanxxit@gmail.com  
 
 *This Conversational Engine represents the core conversation processing technology powering the comprehensive MARVE AI Assistant platform. Developed using advanced software engineering practices and cutting-edge AI/ML technologies.*
 
